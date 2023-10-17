@@ -12,8 +12,12 @@
 ![Picture7](https://github.com/meruiz22/Taller001/assets/147665131/5a3b9f86-152c-489f-8f54-e3a3c640c945)
 ![Picture8](https://github.com/meruiz22/Taller001/assets/147665131/3e078cc3-becd-4055-8426-ebace3071ec0)
 ![Picture9](https://github.com/meruiz22/Taller001/assets/147665131/0fe6b245-2ffa-4e31-aeb8-ad5512eb7ce8)
-## Instalación de Lenguaje Python 
+## Instalación de Lenguaje Python
 ### Instalación de Python 
+![Picture1](https://github.com/meruiz22/Taller001/assets/147665131/78a12f37-6fe8-4e5d-89dc-25c11a1314f5)
+![Picture2](https://github.com/meruiz22/Taller001/assets/147665131/4e7ab2ce-d6fa-4388-81cd-3afda1f0d811)
 ### instalación de SublimeText
+![Picture3](https://github.com/meruiz22/Taller001/assets/147665131/9b8cb9ec-be6a-4aa0-85d5-760361c8a0d5)
+
  
  
