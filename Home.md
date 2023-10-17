@@ -12,7 +12,7 @@
 ![Picture7](https://github.com/meruiz22/Taller001/assets/147665131/5a3b9f86-152c-489f-8f54-e3a3c640c945)
 ![Picture8](https://github.com/meruiz22/Taller001/assets/147665131/3e078cc3-becd-4055-8426-ebace3071ec0)
 ![Picture9](https://github.com/meruiz22/Taller001/assets/147665131/0fe6b245-2ffa-4e31-aeb8-ad5512eb7ce8)
-## Instalación d3e Lenguaje Python 
+## Instalación de Lenguaje Python 
 ### Instalación de Python 
 ### instalación de SublimeText
  
